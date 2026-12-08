@@ -3,7 +3,7 @@ library(quanteda)
 library(spacyr)
 
 # Cargamos el archivo y separaramos las frases
-datos <- readLines("es_ancora-up-test.conllu", encoding = "UTF-8")
+datos <- readLines("../es_ancora-up-test.conllu", encoding = "UTF-8")
 frases <- strsplit(paste(datos, collapse = "\n"),
                    "\n[[:space:]]*\n")[[1]]
 
